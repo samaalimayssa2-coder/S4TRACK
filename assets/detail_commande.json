@@ -1,0 +1,643 @@
+{
+  "COMMANDE": "3000021693",
+  "REF_CLIENT": "4500033359",
+  "SAISON": "SS26",
+  "TYPE_CMD": "ZGRS",
+  "CLIENT": "GARCIA BV",
+  "MODELE": "248_CELIA SLIM_8819",
+  "DATE_EXP_SOUHAITE": "2026-03-28",
+  "DATE_EXP_REELLE": "2026-03-28",
+  "DEMANDEE": 250,
+  "COUPEE": 263,
+  "CONFECTIONNEE": 270,
+  "FACON": "JEANS STONY INTERNATIONAL",
+  "PRIX_CONF": 1890.000,
+  "LAVEE": 263,
+  "DELAVEUR": "ATLANTIC WASHING",
+  "PRIX_LAVA": 0,
+  "EMBALEE": 229,
+  "FINISSAGE": "KING PLUS",
+  "PRIX_FINISS": 0,
+  "DATA_EXPORT": [
+    {
+      "DATE": "2026-03-28",
+      "QTE": 229
+    }
+  ],
+  "DATA_CLIENT": [
+    {
+      "QTE": 229260,
+      "TYPE_CMD": "ZGRS"
+    },
+    {
+      "QTE": 3567,
+      "TYPE_CMD": "ZECH"
+    },
+    {
+      "QTE": 535,
+      "TYPE_CMD": "ZPTR"
+    },
+    {
+      "QTE": 136265,
+      "TYPE_CMD": "ZPRV"
+    },
+    {
+      "QTE": 1061430,
+      "TYPE_CMD": "ZVET"
+    }
+  ],
+  "DATA_MODELE": [
+    {
+      "QTE": 4000,
+      "REF": "4500034829"
+    },
+    {
+      "QTE": 2500,
+      "REF": "4500033249"
+    },
+    {
+      "QTE": 1500,
+      "REF": "4500028586"
+    },
+    {
+      "QTE": 1500,
+      "REF": "4500027150"
+    },
+    {
+      "QTE": 1428,
+      "REF": "4500023743"
+    },
+    {
+      "QTE": 5582,
+      "REF": "4500023742"
+    },
+    {
+      "QTE": 2000,
+      "REF": "4500032714"
+    },
+    {
+      "QTE": 2000,
+      "REF": "4500031113"
+    },
+    {
+      "QTE": 2500,
+      "REF": "4500025211"
+    },
+    {
+      "QTE": 1500,
+      "REF": "4500024776"
+    },
+    {
+      "QTE": 1500,
+      "REF": "4500029243"
+    },
+    {
+      "QTE": 2000,
+      "REF": "4500025378"
+    },
+    {
+      "QTE": 2000,
+      "REF": "4500028665"
+    },
+    {
+      "QTE": 2000,
+      "REF": "4500027071"
+    },
+    {
+      "QTE": 3000,
+      "REF": "4500026854"
+    },
+    {
+      "QTE": 2000,
+      "REF": "4500023770"
+    },
+    {
+      "QTE": 3000,
+      "REF": "4500031286"
+    },
+    {
+      "QTE": 2000,
+      "REF": "4500029418"
+    },
+    {
+      "QTE": 4000,
+      "REF": "4500031114"
+    },
+    {
+      "QTE": 2000,
+      "REF": "4500033359"
+    },
+    {
+      "QTE": 2150,
+      "REF": "4500026464"
+    }
+  ],
+  "COUT": [
+    {
+      "ARTICLE": "FC9961/30 FIL ANTRACIT POLYSTER 30/5000M",
+      "QTE": 4.000,
+      "PRIX": 39.376
+    },
+    {
+      "ARTICLE": "RIVET R12 TIN 178351-E05.B03+ V0030",
+      "QTE": 285.000,
+      "PRIX": 20.235
+    },
+    {
+      "ARTICLE": "RIVET R12 TIN 178351-E05.B03+ V0030",
+      "QTE": 500.000,
+      "PRIX": 35.500
+    },
+    {
+      "ARTICLE": "RIVET R12 TIN 178351-E05.B03+ V0030",
+      "QTE": 870.000,
+      "PRIX": 61.770
+    },
+    {
+      "ARTICLE": "RIVET R12 TIN 178351-E05.B03+ V0030",
+      "QTE": 520.000,
+      "PRIX": 36.920
+    },
+    {
+      "ARTICLE": "JACRON BLACK GARCIA 60*30 DD19-121407/4",
+      "QTE": 500.000,
+      "PRIX": 221.500
+    },
+    {
+      "ARTICLE": "JACRON BLACK GARCIA 60*30 DD19-121407/4",
+      "QTE": 900.000,
+      "PRIX": 398.700
+    },
+    {
+      "ARTICLE": "JACRON BLACK GARCIA 60*30 DD19-121407/4",
+      "QTE": 500.000,
+      "PRIX": 221.500
+    },
+    {
+      "ARTICLE": "JACRON BLACK GARCIA 60*30 DD19-121407/4",
+      "QTE": 300.000,
+      "PRIX": 132.900
+    },
+    {
+      "ARTICLE": "WOVEN FLY LABEL LARGE DARK MOON G-WL-14",
+      "QTE": 870.000,
+      "PRIX": 59.160
+    },
+    {
+      "ARTICLE": "WOVEN FLY LABEL LARGE DARK MOON G-WL-14",
+      "QTE": 490.000,
+      "PRIX": 33.320
+    },
+    {
+      "ARTICLE": "WOVEN FLY LABEL LARGE DARK MOON G-WL-14",
+      "QTE": 500.000,
+      "PRIX": 34.000
+    },
+    {
+      "ARTICLE": "WOVEN FLY LABEL LARGE DARK MOON G-WL-14",
+      "QTE": 270.000,
+      "PRIX": 18.360
+    },
+    {
+      "ARTICLE": "40*84MM CARE TAG DARK INDIGO GARCIA CT23",
+      "QTE": 300.000,
+      "PRIX": 17.400
+    },
+    {
+      "ARTICLE": "40*84MM CARE TAG DARK INDIGO GARCIA CT23",
+      "QTE": 500.000,
+      "PRIX": 29.000
+    },
+    {
+      "ARTICLE": "40*84MM CARE TAG DARK INDIGO GARCIA CT23",
+      "QTE": 900.000,
+      "PRIX": 52.200
+    },
+    {
+      "ARTICLE": "40*84MM CARE TAG DARK INDIGO GARCIA CT23",
+      "QTE": 500.000,
+      "PRIX": 29.000
+    },
+    {
+      "ARTICLE": "HANG TAG GARCIA QR-CODE-60 WOMEN ECRU",
+      "QTE": 300.000,
+      "PRIX": 96.900
+    },
+    {
+      "ARTICLE": "HANG TAG GARCIA QR-CODE-60 WOMEN ECRU",
+      "QTE": 500.000,
+      "PRIX": 161.500
+    },
+    {
+      "ARTICLE": "HANG TAG GARCIA QR-CODE-60 WOMEN ECRU",
+      "QTE": 900.000,
+      "PRIX": 290.700
+    },
+    {
+      "ARTICLE": "HANG TAG GARCIA QR-CODE-60 WOMEN ECRU",
+      "QTE": 500.000,
+      "PRIX": 161.500
+    },
+    {
+      "ARTICLE": "FC7979/30 FIL INDIGO POLYSTER 30/5000MTS",
+      "QTE": 1.000,
+      "PRIX": 16.335
+    },
+    {
+      "ARTICLE": "FC7979/30 FIL INDIGO POLYSTER 30/5000MTS",
+      "QTE": 1.000,
+      "PRIX": 16.335
+    },
+    {
+      "ARTICLE": "FC7979/30 FIL INDIGO POLYSTER 30/5000MTS",
+      "QTE": 1.000,
+      "PRIX": 16.335
+    },
+    {
+      "ARTICLE": "FC7979/30 FIL INDIGO POLYSTER 30/5000MTS",
+      "QTE": 1.000,
+      "PRIX": 16.335
+    },
+    {
+      "ARTICLE": "ZIP 10CM MARINE COL 560 LJ SA",
+      "QTE": 37.000,
+      "PRIX": 29.933
+    },
+    {
+      "ARTICLE": "ZIP 10CM MARINE COL 560 LJ SA",
+      "QTE": 48.000,
+      "PRIX": 38.832
+    },
+    {
+      "ARTICLE": "VIS PASSANT THERMO-COLLANTE BLANC 14MM",
+      "QTE": 800.000,
+      "PRIX": 22.400
+    },
+    {
+      "ARTICLE": "VIS PASSANT THERMO-COLLANTE BLANC 14MM",
+      "QTE": 500.000,
+      "PRIX": 14.000
+    },
+    {
+      "ARTICLE": "VIS PASSANT THERMO-COLLANTE BLANC 14MM",
+      "QTE": 500.000,
+      "PRIX": 14.000
+    },
+    {
+      "ARTICLE": "VIS PASSANT THERMO-COLLANTE BLANC 14MM",
+      "QTE": 300.000,
+      "PRIX": 8.400
+    },
+    {
+      "ARTICLE": "F135/30/ MOUSSE MARINE ELAN30/7000MTS",
+      "QTE": 5.000,
+      "PRIX": 37.825
+    },
+    {
+      "ARTICLE": "F135/30/ MOUSSE MARINE ELAN30/7000MTS",
+      "QTE": 5.000,
+      "PRIX": 37.825
+    },
+    {
+      "ARTICLE": "F135/30/ MOUSSE MARINE ELAN30/7000MTS",
+      "QTE": 5.000,
+      "PRIX": 37.825
+    },
+    {
+      "ARTICLE": "F135/30/ MOUSSE MARINE ELAN30/7000MTS",
+      "QTE": 15.000,
+      "PRIX": 113.475
+    },
+    {
+      "ARTICLE": "SACHET DE CAISSE 60*(2*20)*100 IMP LDPE",
+      "QTE": 110.000,
+      "PRIX": 65.120
+    },
+    {
+      "ARTICLE": "CARTON EMBALLAGE 60*40*30",
+      "QTE": 110.000,
+      "PRIX": 255.200
+    },
+    {
+      "ARTICLE": "INTERCALAIRE DE SEPARATION 58*38",
+      "QTE": 110.000,
+      "PRIX": 25.300
+    },
+    {
+      "ARTICLE": "F0347/36 FIL GRIS POLYSTER 36/5000MTS",
+      "QTE": 2.000,
+      "PRIX": 36.890
+    },
+    {
+      "ARTICLE": "F0347/36 FIL GRIS POLYSTER 36/5000MTS",
+      "QTE": 1.000,
+      "PRIX": 18.445
+    },
+    {
+      "ARTICLE": "F0347/36 FIL GRIS POLYSTER 36/5000MTS",
+      "QTE": 1.000,
+      "PRIX": 18.445
+    },
+    {
+      "ARTICLE": "F0347/36 FIL GRIS POLYSTER 36/5000MTS",
+      "QTE": 1.000,
+      "PRIX": 18.445
+    },
+    {
+      "ARTICLE": "ZIP 11CM MARINE COL 560 LJ SA",
+      "QTE": 313.000,
+      "PRIX": 253.217
+    },
+    {
+      "ARTICLE": "ZIP 11CM MARINE COL 560 LJ SA",
+      "QTE": 122.000,
+      "PRIX": 98.698
+    },
+    {
+      "ARTICLE": "ZIP 11CM MARINE COL 560 LJ SA",
+      "QTE": 333.000,
+      "PRIX": 269.397
+    },
+    {
+      "ARTICLE": "ZIP 11CM MARINE COL 560 LJ SA",
+      "QTE": 517.000,
+      "PRIX": 418.253
+    },
+    {
+      "ARTICLE": "ZIP 12CM MARINE COL 560 LJ-SA",
+      "QTE": 306.000,
+      "PRIX": 247.554
+    },
+    {
+      "ARTICLE": "ZIP 12CM MARINE COL 560 LJ-SA",
+      "QTE": 153.000,
+      "PRIX": 123.777
+    },
+    {
+      "ARTICLE": "ZIP 12CM MARINE COL 560 LJ-SA",
+      "QTE": 138.000,
+      "PRIX": 111.642
+    },
+    {
+      "ARTICLE": "ZIP 12CM MARINE COL 560 LJ-SA",
+      "QTE": 143.000,
+      "PRIX": 115.687
+    },
+    {
+      "ARTICLE": "F0347/50 FIL GRIS POLYSTER 50/5000MTS",
+      "QTE": 5.000,
+      "PRIX": 60.225
+    },
+    {
+      "ARTICLE": "F0347/50 FIL GRIS POLYSTER 50/5000MTS",
+      "QTE": 10.000,
+      "PRIX": 120.450
+    },
+    {
+      "ARTICLE": "F0347/50 FIL GRIS POLYSTER 50/5000MTS",
+      "QTE": 3.000,
+      "PRIX": 36.135
+    },
+    {
+      "ARTICLE": "F0347/50 FIL GRIS POLYSTER 50/5000MTS",
+      "QTE": 7.000,
+      "PRIX": 84.315
+    },
+    {
+      "ARTICLE": "FC8601/50 FIL KAMEL POLYSTER 50/5000MTS",
+      "QTE": 3.000,
+      "PRIX": 39.138
+    },
+    {
+      "ARTICLE": "FC8601/50 FIL KAMEL POLYSTER 50/5000MTS",
+      "QTE": 3.000,
+      "PRIX": 39.138
+    },
+    {
+      "ARTICLE": "FC8601/50 FIL KAMEL POLYSTER 50/5000MTS",
+      "QTE": 6.000,
+      "PRIX": 78.276
+    },
+    {
+      "ARTICLE": "FC8601/50 FIL KAMEL POLYSTER 50/5000MTS",
+      "QTE": 1.000,
+      "PRIX": 13.046
+    },
+    {
+      "ARTICLE": "FC8601/30 FIL KAMEL POLYSTER 30/5000MTS",
+      "QTE": 3.000,
+      "PRIX": 48.909
+    },
+    {
+      "ARTICLE": "FC8601/30 FIL KAMEL POLYSTER 30/5000MTS",
+      "QTE": 8.000,
+      "PRIX": 130.424
+    },
+    {
+      "ARTICLE": "FC8601/30 FIL KAMEL POLYSTER 30/5000MTS",
+      "QTE": 9.000,
+      "PRIX": 146.727
+    },
+    {
+      "ARTICLE": "FC8601/30 FIL KAMEL POLYSTER 30/5000MTS",
+      "QTE": 5.000,
+      "PRIX": 81.515
+    },
+    {
+      "ARTICLE": "FELF9671/30 FIL ELOFLEX GRIS/2000MTS",
+      "QTE": 1.000,
+      "PRIX": 33.724
+    },
+    {
+      "ARTICLE": "FELF9671/30 FIL ELOFLEX GRIS/2000MTS",
+      "QTE": 1.000,
+      "PRIX": 33.724
+    },
+    {
+      "ARTICLE": "FELF9671/30 FIL ELOFLEX GRIS/2000MTS",
+      "QTE": 7.000,
+      "PRIX": 236.068
+    },
+    {
+      "ARTICLE": "FELF9671/30 FIL ELOFLEX GRIS/2000MTS",
+      "QTE": 1.000,
+      "PRIX": 33.724
+    },
+    {
+      "ARTICLE": "F0247/36 FIL MARINE POLYSTER 36/5000MTS",
+      "QTE": 1.000,
+      "PRIX": 18.425
+    },
+    {
+      "ARTICLE": "F0247/36 FIL MARINE POLYSTER 36/5000MTS",
+      "QTE": 2.000,
+      "PRIX": 36.850
+    },
+    {
+      "ARTICLE": "F0247/36 FIL MARINE POLYSTER 36/5000MTS",
+      "QTE": 1.000,
+      "PRIX": 18.425
+    },
+    {
+      "ARTICLE": "F0247/36 FIL MARINE POLYSTER 36/5000MTS",
+      "QTE": 1.000,
+      "PRIX": 18.425
+    },
+    {
+      "ARTICLE": "RONDELLE RENFORT GRIS CLAIR  3CM  24-4",
+      "QTE": 3900.000,
+      "PRIX": 85.800
+    },
+    {
+      "ARTICLE": "RONDELLE RENFORT GRIS CLAIR  3CM  24-4",
+      "QTE": 7000.000,
+      "PRIX": 154.000
+    },
+    {
+      "ARTICLE": "RONDELLE RENFORT GRIS CLAIR  3CM  24-4",
+      "QTE": 3900.000,
+      "PRIX": 85.800
+    },
+    {
+      "ARTICLE": "RONDELLE RENFORT GRIS CLAIR  3CM  24-4",
+      "QTE": 2200.000,
+      "PRIX": 48.400
+    },
+    {
+      "ARTICLE": "30*7MM WOVEN POCKET LABEL DARK MOON",
+      "QTE": 270.000,
+      "PRIX": 5.940
+    },
+    {
+      "ARTICLE": "30*7MM WOVEN POCKET LABEL DARK MOON",
+      "QTE": 500.000,
+      "PRIX": 11.000
+    },
+    {
+      "ARTICLE": "30*7MM WOVEN POCKET LABEL DARK MOON",
+      "QTE": 870.000,
+      "PRIX": 19.140
+    },
+    {
+      "ARTICLE": "30*7MM WOVEN POCKET LABEL DARK MOON",
+      "QTE": 490.000,
+      "PRIX": 10.780
+    },
+    {
+      "ARTICLE": "BOUTON 20MM TIN 178344-E05.B03+ V0056",
+      "QTE": 500.000,
+      "PRIX": 94.500
+    },
+    {
+      "ARTICLE": "BOUTON 20MM TIN 178344-E05.B03+ V0056",
+      "QTE": 300.000,
+      "PRIX": 56.700
+    },
+    {
+      "ARTICLE": "BOUTON 20MM TIN 178344-E05.B03+ V0056",
+      "QTE": 900.000,
+      "PRIX": 170.100
+    },
+    {
+      "ARTICLE": "BOUTON 20MM TIN 178344-E05.B03+ V0056",
+      "QTE": 500.000,
+      "PRIX": 94.500
+    },
+    {
+      "ARTICLE": "RIVET 02 TIN 178346-E05.B03+ V0056",
+      "QTE": 1000.000,
+      "PRIX": 52.000
+    },
+    {
+      "ARTICLE": "RIVET 02 TIN 178346-E05.B03+ V0056",
+      "QTE": 1000.000,
+      "PRIX": 52.000
+    },
+    {
+      "ARTICLE": "RIVET 02 TIN 178346-E05.B03+ V0056",
+      "QTE": 1750.000,
+      "PRIX": 91.000
+    },
+    {
+      "ARTICLE": "RIVET 02 TIN 178346-E05.B03+ V0056",
+      "QTE": 550.000,
+      "PRIX": 28.600
+    },
+    {
+      "ARTICLE": "SACHET PLAST PROTECTION SP5X13 VIGN COMP",
+      "QTE": 500.000,
+      "PRIX": 12.500
+    },
+    {
+      "ARTICLE": "SACHET PLAST PROTECTION SP5X13 VIGN COMP",
+      "QTE": 300.000,
+      "PRIX": 7.500
+    },
+    {
+      "ARTICLE": "SACHET PLAST PROTECTION SP5X13 VIGN COMP",
+      "QTE": 800.000,
+      "PRIX": 20.000
+    },
+    {
+      "ARTICLE": "SACHET PLAST PROTECTION SP5X13 VIGN COMP",
+      "QTE": 500.000,
+      "PRIX": 12.500
+    },
+    {
+      "ARTICLE": "F1/50/SINT FIL BLANC POLYSTER 50/5000YDS",
+      "QTE": 4.000,
+      "PRIX": 33.484
+    },
+    {
+      "ARTICLE": "F1/50/SINT FIL BLANC POLYSTER 50/5000YDS",
+      "QTE": 2.000,
+      "PRIX": 16.742
+    },
+    {
+      "ARTICLE": "F1/50/SINT FIL BLANC POLYSTER 50/5000YDS",
+      "QTE": 2.000,
+      "PRIX": 16.742
+    },
+    {
+      "ARTICLE": "F1/50/SINT FIL BLANC POLYSTER 50/5000YDS",
+      "QTE": 2.000,
+      "PRIX": 16.742
+    },
+    {
+      "ARTICLE": "F45/50/SINT MARINE POLYSTER 50/5000YDS",
+      "QTE": 4.000,
+      "PRIX": 33.448
+    },
+    {
+      "ARTICLE": "F45/50/SINT MARINE POLYSTER 50/5000YDS",
+      "QTE": 2.000,
+      "PRIX": 16.724
+    },
+    {
+      "ARTICLE": "F45/50/SINT MARINE POLYSTER 50/5000YDS",
+      "QTE": 2.000,
+      "PRIX": 16.724
+    },
+    {
+      "ARTICLE": "F45/50/SINT MARINE POLYSTER 50/5000YDS",
+      "QTE": 2.000,
+      "PRIX": 16.724
+    },
+    {
+      "ARTICLE": "DOUBLURE P/C BLANC",
+      "QTE": 315.000,
+      "PRIX": 945.000
+    },
+    {
+      "ARTICLE": "VISELINE CHINE BLANC 8525",
+      "QTE": 500.000,
+      "PRIX": 472.500
+    },
+    {
+      "ARTICLE": "P-ULTRA JET/W OCEAN",
+      "QTE": 2935.700,
+      "PRIX": 30692.744
+    }
+  ],
+  "TOT_REF_QTY": 2000
+}

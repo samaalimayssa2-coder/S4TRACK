@@ -1,0 +1,26 @@
+﻿Analyzing pfe...                                                
+
+  error - Target of URI doesn't exist: '../providers/order_provider.dart' - lib\core\utils\pdf_generator.dart:6:8 - uri_does_not_exist
+  error - Undefined class 'CmdEntry' - lib\core\utils\pdf_generator.dart:25:50 - undefined_class
+  error - Undefined class 'CmdEntry' - lib\core\utils\pdf_generator.dart:33:43 - undefined_class
+  error - Undefined class 'CmdEntry' - lib\core\utils\pdf_generator.dart:75:38 - undefined_class
+  error - Undefined class 'CmdEntry' - lib\core\utils\pdf_generator.dart:101:43 - undefined_class
+  error - Undefined class 'CmdEntry' - lib\core\utils\pdf_generator.dart:120:48 - undefined_class
+  error - Undefined class 'CmdEntry' - lib\core\utils\pdf_generator.dart:163:45 - undefined_class
+  error - Undefined class 'CmdEntry' - lib\core\utils\pdf_generator.dart:182:47 - undefined_class
+  error - The name 'CmdEntry' isn't a type, so it can't be used in an 'as' expression - lib\router\app_router.dart:95:40 - cast_to_non_type
+
+flutter : 9 issues found. 
+(ran in 3.4s)
+Au caractère Ligne:1 : 1
++ flutter analyze 2>&1 | 
+Out-File -Encoding UTF8 
+errors.txt; Get-Conten ...
++ ~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : 
+    NotSpecified: (9 issues   
+  found. (ran in 3.4s):Stri   
+ ng) [], RemoteException
+    + FullyQualifiedErrorId : 
+    NativeCommandError
+ 

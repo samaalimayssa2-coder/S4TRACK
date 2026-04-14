@@ -1,0 +1,21 @@
+﻿Analyzing pfe...                                                
+
+   info - Angle brackets will be interpreted as HTML - lib\data\s4track_api_service.dart:72:21 - unintended_html_in_doc_comment
+warning - The declaration '_buildNoAlerts' isn't referenced - lib\presentation\screens\dashboard_screen.dart:496:10 - unused_element
+warning - The declaration '_AlertCard' isn't referenced - lib\presentation\screens\dashboard_screen.dart:681:7 - unused_element
+warning - The declaration '_AlertSkeleton' isn't referenced - lib\presentation\screens\dashboard_screen.dart:794:7 - unused_element
+warning - The value of the field '_lightBlue' isn't used - lib\presentation\screens\login_screen.dart:20:16 - unused_field
+  error - Expected to find ')' - lib\presentation\screens\login_screen.dart:408:19 - expected_token
+  error - Expected to find ';' - lib\presentation\screens\login_screen.dart:414:7 - expected_token
+warning - Dead code - lib\presentation\screens\login_screen.dart:414:8 - dead_code
+  error - Expected an identifier - lib\presentation\screens\login_screen.dart:414:8 - missing_identifier
+  error - Expected to find ';' - lib\presentation\screens\login_screen.dart:414:8 - expected_token
+  error - Unexpected text ';' - lib\presentation\screens\login_screen.dart:414:8 - unexpected_token
+  error - Expected an identifier - lib\presentation\screens\login_screen.dart:415:5 - missing_identifier
+  error - Unexpected text ';' - lib\presentation\screens\login_screen.dart:415:5 - unexpected_token
+   info - Unnecessary empty statement - lib\presentation\screens\login_screen.dart:415:6 - empty_statements
+warning - The declaration '_miniKpiCard' isn't referenced - lib\presentation\screens\order_detail_screen.dart:1233:10 - unused_element
+warning - The value of the local variable 'updatedFiles' isn't used - lib\update_ui.dart:5:7 - unused_local_variable
+   info - Don't invoke 'print' in production code - lib\update_ui.dart:59:11 - avoid_print
+   info - Don't invoke 'print' in production code - lib\update_ui.dart:65:3 - avoid_print
+

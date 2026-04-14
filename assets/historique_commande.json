@@ -1,0 +1,228 @@
+{
+  "VBELN": "3000021693",
+  "DATE_CR": "2025-12-16",
+  "HEURE_CR": "13:57:31",
+  "USER_CR": "NAJET GHZAIEL",
+  "DATE_PATRO": "0000-00-00",
+  "HEURE_PATRO": "00:00:00",
+  "DATE_SIGN": "0000-00-00",
+  "DATE_OF_COUP": "2026-02-24",
+  "COUP": [
+    {
+      "DATE_C": "2026-02-25",
+      "HEURE_C": "14:15:54",
+      "QTE_C": 263
+    }
+  ],
+  "BL_COUP": [
+    {
+      "BL": 25157,
+      "DATE_BL": "2026-02-25",
+      "HEURE_BL": "13:04:49",
+      "CHAUFFEUR": "AHMED JSI",
+      "QTE_C": 263,
+      "DESTINATION": "JEANS STONY INTERNATIONAL"
+    }
+  ],
+  "RECP_CONF": [
+    {
+      "BL": "3204",
+      "DATE_BL": "2026-03-06",
+      "HEURE_BL": "08:04:57",
+      "QTE_C": 120,
+      "DESTINATION": "JEANS STONY INTERNATIONAL"
+    },
+    {
+      "BL": "3205",
+      "DATE_BL": "2026-03-07",
+      "HEURE_BL": "09:21:24",
+      "QTE_C": 130,
+      "DESTINATION": "JEANS STONY INTERNATIONAL"
+    },
+    {
+      "BL": "3206",
+      "DATE_BL": "2026-03-14",
+      "HEURE_BL": "08:42:01",
+      "QTE_C": 20,
+      "DESTINATION": "JEANS STONY INTERNATIONAL"
+    }
+  ],
+  "BL_CONF": [
+    {
+      "BL": 25349,
+      "DATE_BL": "2026-03-06",
+      "HEURE_BL": "08:05:36",
+      "CHAUFFEUR": "DAOUSSER",
+      "QTE_C": 120,
+      "DESTINATION": "ATLANTIC WASHING"
+    },
+    {
+      "BL": 25377,
+      "DATE_BL": "2026-03-07",
+      "HEURE_BL": "09:55:57",
+      "CHAUFFEUR": "AHMED JSI",
+      "QTE_C": 130,
+      "DESTINATION": "ATLANTIC WASHING"
+    },
+    {
+      "BL": 25517,
+      "DATE_BL": "2026-03-14",
+      "HEURE_BL": "08:44:05",
+      "CHAUFFEUR": "DAOUSSER",
+      "QTE_C": 20,
+      "DESTINATION": "ATLANTIC WASHING"
+    }
+  ],
+  "RECP_LAVA": [
+    {
+      "BL": "1198",
+      "DATE_BL": "2026-03-25",
+      "HEURE_BL": "09:03:10",
+      "QTE_C": 73,
+      "DESTINATION": "ATLANTIC WASHING"
+    },
+    {
+      "BL": "1198",
+      "DATE_BL": "2026-03-26",
+      "HEURE_BL": "14:36:07",
+      "QTE_C": 104,
+      "DESTINATION": "ATLANTIC WASHING"
+    },
+    {
+      "BL": "1198",
+      "DATE_BL": "2026-03-27",
+      "HEURE_BL": "13:15:48",
+      "QTE_C": 86,
+      "DESTINATION": "ATLANTIC WASHING"
+    }
+  ],
+  "BL_RETOUR": [
+    {
+      "BL": 25748,
+      "DATE_BL": "2026-03-28",
+      "HEURE_BL": "08:31:14",
+      "CHAUFFEUR": "IMED",
+      "QTE_C": 4,
+      "DESTINATION": "ATLANTIC WASHING"
+    },
+    {
+      "BL": 9648,
+      "DATE_BL": "2026-03-28",
+      "HEURE_BL": "09:59:44",
+      "CHAUFFEUR": "HSAN",
+      "QTE_C": 4,
+      "DESTINATION": "ETC GROUP JEMMEL"
+    },
+    {
+      "BL": 25760,
+      "DATE_BL": "2026-03-28",
+      "HEURE_BL": "11:21:14",
+      "CHAUFFEUR": "HSEN",
+      "QTE_C": 4,
+      "DESTINATION": "KING PLUS"
+    },
+    {
+      "BL": 25786,
+      "DATE_BL": "2026-03-30",
+      "HEURE_BL": "11:31:42",
+      "CHAUFFEUR": "IMED",
+      "QTE_C": 9,
+      "DESTINATION": "ATLANTIC WASHING"
+    },
+    {
+      "BL": 9661,
+      "DATE_BL": "2026-03-30",
+      "HEURE_BL": "12:28:14",
+      "CHAUFFEUR": "MED TOUILE",
+      "QTE_C": 9,
+      "DESTINATION": "ETC GROUP JEMMEL"
+    }
+  ],
+  "BL_ANIMATION": [
+    {
+      "BL": 906,
+      "DATE_BL": "2026-03-04",
+      "HEURE_BL": "07:15:47",
+      "CHAUFFEUR": "AUCUN",
+      "QTE_C": 263,
+      "DESTINATION": "ETC GROUP JEMMEL"
+    },
+    {
+      "BL": 4415,
+      "DATE_BL": "2026-03-05",
+      "HEURE_BL": "08:41:13",
+      "CHAUFFEUR": "AUCUN",
+      "QTE_C": 263,
+      "DESTINATION": "ABS ZARMDINE"
+    },
+    {
+      "BL": 9527,
+      "DATE_BL": "2026-03-11",
+      "HEURE_BL": "11:14:22",
+      "CHAUFFEUR": "SERIG",
+      "QTE_C": 263,
+      "DESTINATION": "ETC GROUP JEMMEL"
+    }
+  ],
+  "BL_LAVA": [
+    {
+      "BL": 9591,
+      "DATE_BL": "2026-03-24",
+      "HEURE_BL": "09:41:35",
+      "CHAUFFEUR": "MED",
+      "QTE_C": 73,
+      "DESTINATION": "ETC GROUP JEMMEL"
+    },
+    {
+      "BL": 25624,
+      "DATE_BL": "2026-03-24",
+      "HEURE_BL": "10:48:48",
+      "CHAUFFEUR": "MOHAMED",
+      "QTE_C": 73,
+      "DESTINATION": "KING PLUS"
+    },
+    {
+      "BL": 9624,
+      "DATE_BL": "2026-03-26",
+      "HEURE_BL": "13:34:42",
+      "CHAUFFEUR": "IMED",
+      "QTE_C": 104,
+      "DESTINATION": "ETC GROUP JEMMEL"
+    },
+    {
+      "BL": 25701,
+      "DATE_BL": "2026-03-26",
+      "HEURE_BL": "14:01:08",
+      "CHAUFFEUR": "IMED",
+      "QTE_C": 104,
+      "DESTINATION": "KING PLUS"
+    },
+    {
+      "BL": 9635,
+      "DATE_BL": "2026-03-27",
+      "HEURE_BL": "11:50:34",
+      "CHAUFFEUR": "HSAN",
+      "QTE_C": 86,
+      "DESTINATION": "ETC GROUP JEMMEL"
+    },
+    {
+      "BL": 25729,
+      "DATE_BL": "2026-03-27",
+      "HEURE_BL": "13:06:53",
+      "CHAUFFEUR": "HSEN",
+      "QTE_C": 86,
+      "DESTINATION": "KING PLUS"
+    }
+  ],
+  "LISTE_COLISAGE": [
+    {
+      "DATEEX": "2026-03-28",
+      "QTE_EMB": 229,
+      "NCOL": 14,
+      "PBRUT": 14.000,
+      "PNET": 0,
+      "N_FACT": "20260155",
+      "DATE_FACT": "2026-03-26"
+    }
+  ]
+}

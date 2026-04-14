@@ -1,0 +1,4 @@
+Analyzing pfe...                                                
+
+  error - Expected to find ')' - lib\presentation\screens\product_list_screen.dart:1075:6 - expected_token
+

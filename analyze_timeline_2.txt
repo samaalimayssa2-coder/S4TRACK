@@ -1,0 +1,12 @@
+﻿Analyzing pfe...
+
+warning - lib\presentation\screens\dashboard_screen.dart:496:10 - The declaration '_buildNoAlerts' isn't referenced. Try removing the declaration of '_buildNoAlerts'. - unused_element
+warning - lib\presentation\screens\dashboard_screen.dart:681:7 - The declaration '_AlertCard' isn't referenced. Try removing the declaration of '_AlertCard'. - unused_element
+warning - lib\presentation\screens\dashboard_screen.dart:794:7 - The declaration '_AlertSkeleton' isn't referenced. Try removing the declaration of '_AlertSkeleton'. - unused_element
+warning - lib\presentation\screens\order_detail_screen.dart:1240:10 - The declaration '_miniKpiCard' isn't referenced. Try removing the declaration of '_miniKpiCard'. - unused_element
+warning - lib\update_ui.dart:5:7 - The value of the local variable 'updatedFiles' isn't used. Try removing the variable or using it. - unused_local_variable
+   info - lib\data\s4track_api_service.dart:72:21 - Angle brackets will be interpreted as HTML. Try using backticks around the content with angle brackets, or try replacing `<` with `&lt;` and `>` with `&gt;`. - unintended_html_in_doc_comment
+   info - lib\update_ui.dart:59:11 - Don't invoke 'print' in production code. Try using a logging framework. - avoid_print
+   info - lib\update_ui.dart:65:3 - Don't invoke 'print' in production code. Try using a logging framework. - avoid_print
+
+8 issues found.
